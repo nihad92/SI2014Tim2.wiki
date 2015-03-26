@@ -14,7 +14,7 @@ Minimalno sedmični izvještaj je potreban, odnosno sedmični i mjesečni, dnevn
 Da, naravno. Cilj toga je da se može napraviti izvještaj o utrošenom vremenu, gdje su parametri: vremenski period – jedna dimezija, naručioc – druga dimenzija i projekat kao treća dimenzija. Naručioc može imati više projekata koje radimo za njega, ali mi želimo da znamo koliko vremena je potrošeno po određenom projektu. 
 
 **6. Pored ispisa izvještaja, da li biste voljeli da aplikacija na administratorskom nivou ispisuje statistiku na sedmičnom, mjesečnom i godišnjem nivou o radu zaposlenika?**
-Da. To bi mogla biti sljedeća dimenzija gdje se može dobiti izvještaj po ljudima, odnosno koliko je sam resur, odnosno sam čovjek potrošen u određenom periodu. 
+Da. To bi mogla biti sljedeća dimenzija gdje se može dobiti izvještaj po ljudima, odnosno koliko je sam resurs, odnosno sam čovjek potrošen u određenom periodu. 
 
 **7. Da li bi na administratorskom nivou bile potrebne još neke vrste aplikacija za monitoring i ukoliko bi, kakve funkcionalnosti bi trebale imati?**
 Trenutno mi ništa ne pada na pamet.
@@ -23,7 +23,7 @@ Trenutno mi ništa ne pada na pamet.
 Oko 10. 
 
 **9. Da li bi to bile neke grupe zaposlenika, tako da svaka od tih grupa ima različite funkcionalnosti?**
-Može. U projekat se mogu uvesti neke klase poslova, recimo database reporting, programiranje i slično. Možemo stavljati ljude da pripadaju jednoj ili više grupa, a onda se pod tim kategorijama evidentiranog rada može vidjeti koliko je ko određenog vremena potrošio, odnosno da li je to bilo programiranje, rad na bazama, pisanje izvještaja i tako dalje..
+Može. U projekat se mogu uvesti neke klase poslova, recimo database reporting, programiranje i slično. Možemo stavljati ljude da pripadaju jednoj ili više grupa, a onda se pod tim kategorijama evidentiranog rada može vidjeti koliko je ko određenog vremena potrošio, odnosno da li je to bilo programiranje, rad na bazama, pisanje izvještaja i tako dalje.
 
 **10. Da li bi bilo potrebno za zaposlenike omogućiti vid autentifikacije u preko jedinstvenog korisničkog profila, čime bi se spriječio lažni unos podataka od strane drugih zaposlenika?**
 Da. Svaki zaposlenik treba da ima svoje korisničko ime i lozinku s kojom će se prijavljivati u program. Bez ikakvog pretjerivanja. Matični brojevi nisu neophodni. Ime, prezime i grupa, odnosno neke specijalnosti ranije spomenute, su osnovni podaci koji treba da imaju. S jedne strane će ti ljudi unostiti svoje timesheet – ove, bez mogućnosti da vide konačni izvještaj. Treba da postoji druga grupa korisnika, koja na kraju vidi rezultat svega toga i koja može da pravi bilo kakve izvještaje na osnovu kojih će se generisati neka faktura prema naručiocu. I administracija kao treća grupa koja bi pravila nove korisnike. U suštini, administrator, supervizor i radnici.
